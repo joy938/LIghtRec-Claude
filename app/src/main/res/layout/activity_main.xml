@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#14161A"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="🎥 হালকা স্ক্রিন রেকর্ডার"
+            android:textColor="#E8EAED"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="ফ্রেম রেট (FPS)"
+            android:textColor="#9AA0A6"
+            android:textSize="14sp" />
+
+        <RadioGroup
+            android:id="@+id/rgFps"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <RadioButton
+                android:id="@+id/fps30"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:checked="true"
+                android:text="30 fps"
+                android:textColor="#E8EAED" />
+
+            <RadioButton
+                android:id="@+id/fps60"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="24dp"
+                android:text="60 fps"
+                android:textColor="#E8EAED" />
+        </RadioGroup>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="অডিও"
+            android:textColor="#9AA0A6"
+            android:textSize="14sp" />
+
+        <RadioGroup
+            android:id="@+id/rgAudio"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <RadioButton
+                android:id="@+id/aPhone"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:checked="true"
+                android:text="📱 শুধু ফোনের আওয়াজ"
+                android:textColor="#E8EAED" />
+
+            <RadioButton
+                android:id="@+id/aBoth"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="📱🎤 ফোনের আওয়াজ + বাইরের আওয়াজ"
+                android:textColor="#E8EAED" />
+
+            <RadioButton
+                android:id="@+id/aNone"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🔇 আওয়াজ ছাড়া"
+                android:textColor="#E8EAED" />
+        </RadioGroup>
+
+        <Button
+            android:id="@+id/btnStart"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:backgroundTint="#FF4D4F"
+            android:text="▶ রেকর্ড শুরু"
+            android:textColor="#FFFFFF"
+            android:textSize="17sp" />
+
+        <Button
+            android:id="@+id/btnStop"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="#3A4150"
+            android:enabled="false"
+            android:text="⏹ থামান ও সেভ"
+            android:textColor="#FFFFFF"
+            android:textSize="17sp" />
+
+        <TextView
+            android:id="@+id/tvStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:lineSpacingExtra="4dp"
+            android:text="রেকর্ড শুরু করলে অ্যাপ নিজে সরে যাবে। থামাতে নোটিফিকেশনের \"থামান\" বাটন চাপুন।"
+            android:textColor="#9AA0A6"
+            android:textSize="14sp" />
+    </LinearLayout>
+</ScrollView>
