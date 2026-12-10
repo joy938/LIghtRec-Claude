@@ -115,7 +115,7 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="16dp"
             android:lineSpacingExtra="4dp"
-            android:text="রেকর্ড শুরু করলে অ্যাপ নিজে সরে যাবে। থামাতে নোটিফিকেশনের \"থামান\" বাটন চাপুন।"
+            android:text="রেকর্ড শুরু করলে অ্যাপ নিজে সরে যাবে। থামাতে নোটিফিকেশনের &quot;থামান&quot; বাটন চাপুন।"
             android:textColor="#9AA0A6"
             android:textSize="14sp" />
     </LinearLayout>

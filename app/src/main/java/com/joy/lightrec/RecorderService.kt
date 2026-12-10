@@ -125,9 +125,7 @@ class RecorderService : Service() {
         }, main)
 
         // স্ক্রিনের মাপ (ছোট দিক সর্বোচ্চ 1080, ১৬-এর গুণিতক)
-        val dm = DisplayMetrics()
-        @Suppress("DEPRECATION")
-        (getSystemService(WINDOW_SERVICE) as WindowManager).defaultDisplay.getRealMetrics(dm)
+        val dm = realMetrics()
         val sc = minOf(1f, 1080f / minOf(dm.widthPixels, dm.heightPixels))
         val w = ((dm.widthPixels * sc).toInt() / 16 * 16).coerceAtLeast(16)
         val h = ((dm.heightPixels * sc).toInt() / 16 * 16).coerceAtLeast(16)
@@ -209,6 +207,14 @@ class RecorderService : Service() {
         vThread = Thread { drainVideo() }.also { it.start() }
         if (audio != 2) aThread = Thread { audioLoop() }.also { it.start() }
         recording = true
+    }
+
+    @Suppress("DEPRECATION")
+    private fun realMetrics(): DisplayMetrics {
+        val dm = DisplayMetrics()
+        val wm = getSystemService(WINDOW_SERVICE) as WindowManager
+        wm.defaultDisplay.getRealMetrics(dm)
+        return dm
     }
 
     // ---------- ভিডিও ডেটা ফাইলে লেখা ----------

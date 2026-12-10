@@ -82,9 +82,9 @@ class MainActivity : Activity() {
         askCapture()
     }
 
+    @Suppress("DEPRECATION")
     private fun askCapture() {
         val mpm = getSystemService(MediaProjectionManager::class.java)
-        @Suppress("DEPRECATION")
         startActivityForResult(mpm.createScreenCaptureIntent(), reqCapture)
     }
 
